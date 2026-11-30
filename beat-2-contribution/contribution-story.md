@@ -55,7 +55,7 @@ one in the week it belongs to.
 
 **Unit 5: Finding the suitable issue**
 
-For this, I created a scout to search through a suitable GitHub repo as a simple search query is often not good enough; there are some things that can only be interpreted such as a issue labeled as open with a linked pr.  There were some troubles getting the scout running, but I was able to get it working.
+For this, I created a scout to search through a suitable GitHub repo as a simple search query is often not good enough; there are some things that can only be interpreted such as a issue labeled as open with a linked pr.  There were some troubles getting the scout running, but I was able to get it working.  Some troubles included the fact that not all repositories are in English, though I feel this could potentially still be workable due to the today's powerful AI translation tools.
 
 **Unit 6: [one line on the tool work]**
 
