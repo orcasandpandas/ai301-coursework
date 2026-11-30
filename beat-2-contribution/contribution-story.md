@@ -8,9 +8,8 @@ format criteria grade exactly that. Your course repo link is the whole submissio
 files and no evidence uploads are part of Assignment 5.
 
 **Contribution Number:** [1]
-**Student:** [Student name]
-**GitHub Username:** [your GitHub username, exactly as it appears on your profile - no @, no
-profile URL. Your comments upstream are identified by this name.]
+**Student:** Victor Huang
+**GitHub Username:** orcasandpandas
 **Issue:** [GitHub issue link]
 **Pull Request:** [GitHub PR link, once opened]
 
@@ -40,11 +39,10 @@ fill it there):
 ```text
 **Toolkit**
 
-- Tool: [which tool did this phase's work, and how you used it]
-- What it produced: [described in a sentence or a short excerpt]
+- Tool: issue-scout
+- What it produced: This searched all of GitHub repositories for issues that seemed the most suitable to my preferences
 - Difficulties: [what fought you or fell short, or "none met"]
-- What changed: [the patch, revision, or workaround, what you would
-  update, or "nothing"]
+- What changed: "nothing", I think the filters and query gave satisfactory answers.
 ```
 
 This section also keeps one short dated entry per week of tool work,
@@ -55,10 +53,9 @@ happened; these entries are the toolkit's own timeline.
 All four entries are graded. Keep every heading below, and fill each
 one in the week it belongs to.
 
-**Unit 5: [one line on the tool work]**
+**Unit 5: Finding the suitable issue**
 
-[2-4 sentences: what you built (the scout, your strategy), what broke
-or fell short, what changed because of it.]
+For this, I created a scout to search through a suitable GitHub repo as a simple search query is often not good enough; there are some things that can only be interpreted such as a issue labeled as open with a linked pr.  There were some troubles getting the scout running, but I was able to get it working.
 
 **Unit 6: [one line on the tool work]**
 
